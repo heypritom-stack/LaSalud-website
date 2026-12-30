@@ -1,8 +1,18 @@
+
+/* ========================================
+   01. GLOBAL RESET
+======================================== */
+
 * {
     padding: 0px;
     margin: 0px;
-
 }
+
+
+/* ========================================
+   02. NAVIGATION BAR
+======================================== */
+
 #navbar {
     height: 120px;
     background-color: #211d1a;
@@ -12,37 +22,54 @@
     align-items: center;
     justify-content: space-between;
     border-bottom: 1px solid gray
-
 }
+
+
+/* Navigation Links */
+
 nav {
     display: flex;
     gap: 30px;
     font-size: 25px;
 }
+
 nav a {
     color: white;
     text-decoration: none;
     transition: 0.3s;
 }
+
 nav a:hover {
     color: orange;
 }
+
+
+/* ========================================
+   03. BRAND LOGO & SUBTITLE
+======================================== */
+
 #logo {
     font-size: 70px;
     margin-top: 5px;
     font-family: serif;
     text-decoration: bold;
     margin-left: 10px;
-    
 }
+
 #subtitle {
     color: #f18b5c;
     margin-left: 10px;
     font-size: 20px;
 }
+
+
+/* ========================================
+   04. SEARCH BAR & BUTTON
+======================================== */
+
 input {
     height: 35px;
-    width:180px;
+    width: 180px;
     padding: 0 10px;
     border: none;
     border-radius: 6px 0 0 6px;
@@ -59,97 +86,139 @@ button {
     cursor: pointer;
     box-sizing: border-box;
     margin-right: 15px;
+}
 
+button:hover {
+    background-color: #c46a32;
 }
-button:hover{
-    background-color:#c46a32;
-}
+
+
+/* ========================================
+   05. HERO SECTION
+======================================== */
+
 .container {
     display: flex;
     flex-direction: row;
     width: 100%;
     align-items: stretch;
 }
+
+
+/* Hero Section - Left Side */
+
 .firstdiv {
-    height:500px;
+    height: 500px;
     width: 40%;
-    background-color:#C87519;
+    background-color: #C87519;
 }
+
 .firstdiv #title {
     text-align: center;
     margin-top: 60px;
     font-size: 30px;
     text-decoration: bold;
 }
+
+
+/* Hero Section - Right Side */
+
 .seconddiv {
     height: 500px;
     width: 60%;
     display: block;
-   
 }
+
 .seconddiv img {
-   
     height: 100%;
     width: 100%;
     object-fit: cover;
     display: block;
 }
-#heading{
+
+
+/* Hero Section - Main Headings */
+
+#heading {
     font-size: 100px;
     color: white;
     font-weight: bold;
     text-align: center;
     margin-top: 16%;
-    font-family:cursive
+    font-family: cursive
 }
+
 #heading2 {
     font-size: 90px;
     color: white;
     font-weight: bold;
     text-align: center;
-    
 }
+
+
+/* ========================================
+   06. MAIN BODY & MENU SECTION
+======================================== */
+
 .body {
     height: 100%;
     width: 100%;
     background-color: rgba(245, 239, 230, 0.9);
+
     display: flex;
     justify-content: left;
     align-items: top;
+
     margin-top: 10px;
     margin-left: 10px;
     margin-bottom: 10px;
     margin-right: 20px;
+
     gap: 20px;
     flex-wrap: wrap;
-
 }
+
+
+/* Menu Category Cards */
+
 .body #box {
     height: 200px;
     width: 200px;
-    background-color:#C87519;
+    background-color: #C87519;
     border-radius: 10px;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
+
     padding-bottom: 10px;
     color: white;
     font-size: 25px;
-    flex-direction:column;
+    flex-direction: column;
     overflow: hidden;
     text-decoration: none;
-
-
 }
+
+
+/* Menu Card Hover Effect */
+
 .body #box:hover {
-    background-color:#a65b12;
+    background-color: #a65b12;
     transition: 0.3s;
 }
-.body #box img{
+
+
+/* Menu Card Images */
+
+.body #box img {
     width: 100%;
     height: 80%;
     object-fit: cover;
 }
+
+
+/* Menu Card Links */
+
 .body #box a {
     text-decoration: none;
     color: white;
@@ -158,57 +227,77 @@ button:hover{
 }
 
 
-
-
-
-
-
-
-
-
-
-
+/* ========================================
+   07. FOOTER SECTION
+======================================== */
 
 .footer {
     background-color: #191714;
     color: white;
     padding: 30px 30px 20px;
 }
+
+
+/* Footer Container */
+
 .footer-container {
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 30px;
 }
+
+
+/* Footer Content Boxes */
+
 .footer-box {
     flex: 1;
     min-width: 200px;
 }
+
+
+/* Footer Headings */
+
 .footer-box h2 {
     color: #f3a44a;
     font-size: 35px;
 }
+
 .footer-box h3 {
     color: #f3a44a;
     font-size: 15px;
     margin-bottom: 15px;
 }
+
+
+/* Footer Paragraphs */
+
 .footer-box p {
     color: #c8c3bd;
     line-height: 1.8;
-
 }
-.footer-box a{
+
+
+/* Footer Links */
+
+.footer-box a {
     display: block;
     color: #c8c3bd;
     text-decoration: none;
     margin-bottom: 10px;
     transition: 0.3s;
 }
+
 .footer-box a:hover {
     color: #f3a44a;
     padding-left: 5px;
 }
+
+
+/* ========================================
+   08. FOOTER COPYRIGHT SECTION
+======================================== */
+
 .footer-bottom {
     border-top: 1px solid #494039;
     text-align: center;
